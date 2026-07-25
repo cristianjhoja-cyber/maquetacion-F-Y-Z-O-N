@@ -1,0 +1,455 @@
+/*==================================================
+    CONFIGURACIÓN GENERAL
+==================================================*/
+html{
+    scroll-behavior:smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f0f0f;
+    color:#fff;
+}
+section{
+    padding:80px 10%;
+}
+
+/*==================================================
+    HEADER
+==================================================*/
+header{
+    width:100%;
+    height:80px;
+    background:#000;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 8%;
+    box-shadow:0 5px 15px rgba(0,0,0,.5);
+}
+/*==================================================
+    LOGO
+==================================================*/
+.logo h1{
+    color:#d4af37;
+    font-size:35px;
+    letter-spacing:3px;
+}
+/*==================================================
+    MENÚ DE NAVEGACIÓN
+==================================================*/
+.nav-links{
+    display:flex;
+    align-items:center;
+}
+.nav-links a{
+    text-decoration:none;
+    color:#fff;
+    font-family:Georgia, serif;
+    font-size:1.1rem;
+    margin-right:30px;
+    position:relative;
+    padding-bottom:9px;
+    transition:.3s;
+}
+.nav-links a:last-child{
+    margin-right:0;
+}
+.nav-links a:hover{
+    color:#d4af37;
+}
+/* Línea animada */
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:2px;
+    background:#fff;
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:.3s;
+}
+.nav-links a:hover::after{
+    transform:scaleX(1);
+}
+/*==================================================
+    HERO BANNER
+==================================================*/
+.hero-banner{
+    position:relative;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+/*==================================================
+    VIDEO DE FONDO
+==================================================*/
+.hero-video{
+    position:absolute;
+    top:58%;
+    left:50%;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transform:translate(-50%,-50%);
+    z-index:1;
+}
+/*==================================================
+    CAPA OSCURA
+==================================================*/
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+    z-index:2;
+}
+/*==================================================
+    CONTENIDO DEL BANNER
+==================================================*/
+.hero-content{
+    position:relative;
+    z-index:3;
+    text-align:center;
+   color:#fff;
+}
+.hero-content h1{
+    font-family:Georgia, serif;
+    font-size:48px;
+    letter-spacing:2px;
+   margin-bottom:15px;
+}
+.hero-content p{
+    font-size:18px;
+    margin-bottom:35px;
+}
+/*==================================================
+    BOTÓN
+==================================================*/
+.btn-minimal{
+    display:inline-block;
+    padding:12px 35px;
+    border:1px solid #fff;
+    color:#fff;
+    text-decoration:none;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    transition:.4s;
+}
+a{
+    text-decoration:none;
+}
+.btn-minimal:hover{
+    background:#fff;
+    color:#000;
+}
+/*==================================================
+    CATÁLOGO
+==================================================*/
+.coleccion{
+    text-align:center;
+}
+.coleccion h2{
+    font-size:40px;
+    color:#d4af37;
+    margin-bottom:50px;
+}
+a{
+    text-decoration:none;
+    color: black;
+}
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+/*==================================================
+    PARRAFO
+==================================================*/
+p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:18px;
+}
+/*==================================================
+    TARJETAS
+==================================================*/
+.card{
+    width:300px;
+    background:#1a1a1a;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+}
+.card:hover{
+   transform:translateY(-10px);
+}
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+.card h3{
+    margin:20px 0 10px;
+}
+.card p{
+    color:#d4af37;
+    margin-bottom:20px;
+    font-size:20px;
+}   
+.card button {
+    margin-bottom:20px;
+    padding:12px 30px;
+    border:none;
+    background:#d4af37;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+.card button:hover{
+    background:#fff;
+}
+/*==================================================
+    PRODUCTOS DESTACADOS
+==================================================*/
+.destacados{
+    background:#111;
+    text-align:center;
+}
+.destacados h2{
+    color:#d4af37;
+    font-size:40px;
+    margin-bottom:50px;
+}
+.producto{
+    width:280px;
+    background:#1c1c1c;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+}
+.producto:hover{
+    transform:scale(1.05);
+}
+.producto img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+.producto h3{
+    margin:20px 0 10px;
+}
+.producto span{
+    display:block;
+    color:#d4af37;
+    font-size:20px;
+    margin-bottom:20px;
+}
+/*==================================================
+    SOBRE FYZON
+==================================================*/
+.nosotros{
+    text-align:center;
+}
+.nosotros h2{
+    color:#d4af37;
+    font-size:40px;
+    margin-bottom:30px;
+}
+.nosotros p{
+    width:70%;
+    margin:auto;
+    line-height:35px;
+    font-size:18px;
+}
+/*==================================================
+    CONTACTO
+==================================================*/
+.contacto{
+   text-align:center;
+}
+.contacto h2{
+    color:#d4af37;
+    margin-bottom:40px;
+    font-size:40px;
+}
+form{
+    width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+input,
+textarea{
+    padding:15px;
+    border:none;
+    outline:none;
+    background:#1c1c1c;
+    color:#fff;
+    border-radius:10px;
+}
+textarea{
+    height:150px;
+    resize:none;
+}
+form button{
+    padding:15px;
+    background:#d4af37;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+form button:hover{
+    background:#fff;
+}
+/*==================================================
+    CONTENEDOR (formulario + imagen)
+==================================================*/
+.contenedor-contacto{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:40px;
+    max-width:1100px;
+    margin:0 auto;
+    text-align:left;
+    flex-wrap:wrap;
+}
+/*==================================================
+    FORMULARIO
+==================================================*/
+.formulario{
+    flex:1;
+    min-width:280px;
+    max-width:500px;
+}
+.formulario h3{
+    color:#d4af37;
+    margin-bottom:20px;
+    font-family:Georgia, serif;
+}
+.formulario form{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+.formulario input,
+.formulario textarea{
+    padding:15px;
+    border:none;
+    outline:none;
+    background:#1c1c1c;
+    color:#fff;
+    border-radius:10px;
+}
+.formulario textarea{
+    height:150px;
+    resize:none;
+}
+.formulario button{
+    padding:15px;
+    background:#d4af37;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+.formulario button:hover{
+    background:#fff;
+}
+/*==================================================
+    IMAGEN
+==================================================*/
+.imagen-contacto{
+    flex:1.2;
+    min-width:280px;
+    max-width:800px;
+    margin:10px auto;
+    margin-top:50px;
+}
+.imagen-contacto img{
+    width:130%;
+    height:100%;
+    border-radius:20px;
+    box-shadow:0 5px 15px#d4af37;
+}
+
+/*==================================================
+    FOOTER
+==================================================*/
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:40px 20px;
+}
+footer h3{
+    color:#d4af37;
+    font-size:30px;
+    margin-bottom:10px;
+}
+footer p{
+    margin-bottom:20px;
+}
+.redes{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+.redes a{
+    font-size:28px;
+    color:#fdfdfd;
+    cursor:pointer;
+    transition:.3s;
+}
+.redes a:hover{
+    color:#d4af37;
+    transform:scale(1.2);
+}
+/*==================================================
+    RESPONSIVE
+==================================================*/
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+    }
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:15px;
+    }
+    .hero-content h1{
+        font-size:35px;
+    }
+    .hero-content p{
+        font-size:16px;
+    }
+    form{
+        width:100%;
+    }
+    .nosotros p{
+        width:100%;
+    }
+    .href{
+        font-size:20px;
+    }
+    
+}
